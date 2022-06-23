@@ -1,1 +1,2 @@
 # Welcome to the Gakusei wiki!
+**Gakusei(学生)** is a lightweight C++ library for school staff management. It is a very light library and the code is very simple and clearly written, but to make it even more clearer, I decided to create this **Wiki** page!
